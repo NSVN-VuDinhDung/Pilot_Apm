@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "ElasticApmService\\ElasticApmService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "OpenTelemetryService\\OpenTelemetryService.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

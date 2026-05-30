@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ElasticApmService/ElasticApmService.csproj" />
+  <Project Path="OpenTelemetryService/OpenTelemetryService.csproj" />
+</Solution>

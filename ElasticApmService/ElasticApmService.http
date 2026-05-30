@@ -1,0 +1,6 @@
+@ElasticApmService_HostAddress = http://localhost:5089
+
+GET {{ElasticApmService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
